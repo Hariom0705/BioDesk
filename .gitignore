@@ -21,6 +21,7 @@ private.key
 # Temporary files & exports
 temp/
 *.png
+!screenshots/*.png
 *.sdf
 *.jpg
 results/

@@ -1,0 +1,499 @@
+┌ Info: 2026-02-03 18:00:37 Watching ["C:\\Users\\Hariom\\.gemini\\antigravity\\scratch\\MiniFastQC"]
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:19
+┌ Info: 2026-02-03 18:01:06 Autoreloading
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:22
+┌ Info: 2026-02-03 18:02:48 Watching ["C:\\Users\\Hariom\\.gemini\\antigravity\\scratch\\MiniFastQC"]
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:19
+┌ Info: 2026-02-03 18:03:37 Web Server starting at http://127.0.0.1:8000 - press Ctrl/Cmd+C to stop the server. 
+└ @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:194
+┌ Info: 2026-02-03 18:03:40 Autoreloading
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:22
+┌ Info: 2026-02-03 18:03:41 Listening on: 127.0.0.1:8000, thread id: 1
+└ @ HTTP.Servers C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:382
+┌ Error: 2026-02-03 18:04:38 UndefVarError: `span` not defined
+│ Stacktrace:
+│   [1] ui()
+│     @ Main C:\Users\Hariom\.gemini\antigravity\scratch\MiniFastQC\app.jl:84
+│   [2] html!(data::typeof(ui); context::Module, status::Int64, headers::Dict{String, String}, layout::String, forceparse::Bool, noparse::Bool, vars::Base.Pairs{Symbol, Main_ReactiveModel!_1, Tuple{Symbol}, NamedTuple{(:model,), Tuple{Main_ReactiveModel!_1}}})
+│     @ Genie.Renderer.Html C:\Users\Hariom\.julia\packages\Genie\10p19\src\renderers\Html.jl:598
+│   [3] (::Stipple.Pages.var"#6#7"{typeof(ui), String, Module, Int64, Int64, Module, Bool, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}, Page})()
+│     @ Stipple.Pages C:\Users\Hariom\.julia\packages\Stipple\PeeOU\src\Pages.jl:90
+│   [4] run_route(r::Genie.Router.Route)
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:547
+│   [5] route_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:172
+│   [6] route_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:147 [inlined]
+│   [7] handle_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:321
+│   [8] handle_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:313 [inlined]
+│   [9] (::Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response})()
+│     @ Genie.Server C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\macros.jl:123
+│  [10] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [11] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [12] #153
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:425 [inlined]
+│  [13] run_work_thunk(thunk::Distributed.var"#153#154"{Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response}, Tuple{}, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}}, print_error::Bool)
+│     @ Distributed C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\process_messages.jl:70
+│  [14] #remotecall_fetch#158
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:450 [inlined]
+│  [15] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:449 [inlined]
+│  [16] #remotecall_fetch#162
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [17] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [18] setup_http_listener(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:365
+│  [19] setup_http_listener (repeats 2 times)
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:363 [inlined]
+│  [20] (::Genie.Server.var"#25#26"{typeof(Genie.Server.setup_http_listener)})(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:334
+│  [21] setup_http_streamer(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:354
+│  [22] (::Genie.Server.var"#6#12")(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:125
+│  [23] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [24] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [25] handle_connection(f::Function, c::HTTP.Connections.Connection{Sockets.TCPSocket}, listener::HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, readtimeout::Int64, access_log::Nothing, verbose::Bool)
+│     @ HTTP.Servers C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:469
+│  [26] macro expansion
+│     @ C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:401 [inlined]
+│  [27] (::HTTP.Servers.var"#16#17"{Genie.Server.var"#6#12", HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, Set{HTTP.Connections.Connection}, Int64, Nothing, ReentrantLock, Bool, Base.Semaphore, HTTP.Connections.Connection{Sockets.TCPSocket}})()
+│     @ HTTP.Servers .\task.jl:514
+│ 
+└ @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:377
+┌ Error: 2026-02-03 18:04:44 UndefVarError: `span` not defined
+│ Stacktrace:
+│   [1] ui()
+│     @ Main C:\Users\Hariom\.gemini\antigravity\scratch\MiniFastQC\app.jl:84
+│   [2] html!(data::typeof(ui); context::Module, status::Int64, headers::Dict{String, String}, layout::String, forceparse::Bool, noparse::Bool, vars::Base.Pairs{Symbol, Main_ReactiveModel!_1, Tuple{Symbol}, NamedTuple{(:model,), Tuple{Main_ReactiveModel!_1}}})
+│     @ Genie.Renderer.Html C:\Users\Hariom\.julia\packages\Genie\10p19\src\renderers\Html.jl:598
+│   [3] (::Stipple.Pages.var"#6#7"{typeof(ui), String, Module, Int64, Int64, Module, Bool, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}, Page})()
+│     @ Stipple.Pages C:\Users\Hariom\.julia\packages\Stipple\PeeOU\src\Pages.jl:90
+│   [4] run_route(r::Genie.Router.Route)
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:547
+│   [5] route_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:172
+│   [6] route_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:147 [inlined]
+│   [7] handle_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:321
+│   [8] handle_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:313 [inlined]
+│   [9] (::Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response})()
+│     @ Genie.Server C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\macros.jl:123
+│  [10] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [11] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [12] #153
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:425 [inlined]
+│  [13] run_work_thunk(thunk::Distributed.var"#153#154"{Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response}, Tuple{}, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}}, print_error::Bool)
+│     @ Distributed C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\process_messages.jl:70
+│  [14] #remotecall_fetch#158
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:450 [inlined]
+│  [15] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:449 [inlined]
+│  [16] #remotecall_fetch#162
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [17] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [18] setup_http_listener(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:365
+│  [19] setup_http_listener (repeats 2 times)
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:363 [inlined]
+│  [20] (::Genie.Server.var"#25#26"{typeof(Genie.Server.setup_http_listener)})(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:334
+│  [21] setup_http_streamer(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:354
+│  [22] (::Genie.Server.var"#6#12")(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:125
+│  [23] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [24] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [25] handle_connection(f::Function, c::HTTP.Connections.Connection{Sockets.TCPSocket}, listener::HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, readtimeout::Int64, access_log::Nothing, verbose::Bool)
+│     @ HTTP.Servers C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:469
+│  [26] macro expansion
+│     @ C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:401 [inlined]
+│  [27] (::HTTP.Servers.var"#16#17"{Genie.Server.var"#6#12", HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, Set{HTTP.Connections.Connection}, Int64, Nothing, ReentrantLock, Bool, Base.Semaphore, HTTP.Connections.Connection{Sockets.TCPSocket}})()
+│     @ HTTP.Servers .\task.jl:514
+│ 
+└ @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:377
+┌ Info: 2026-02-03 18:05:19 Autoreloading
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:22
+┌ Info: 2026-02-03 18:05:47 Watching ["C:\\Users\\Hariom\\.gemini\\antigravity\\scratch\\MiniFastQC"]
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:19
+i); context::Module, status::Int64, headers::Dict{String, String}, layout::String, forceparse::Bool, noparse::Bool, vars::Base.Pairs{Symbol, Main_ReactiveModel!_1, Tuple{Symbol}, NamedTuple{(:model,), Tuple{Main_ReactiveModel!_1}}})
+│     @ Genie.Renderer.Html C:\Users\Hariom\.julia\packages\Genie\10p19\src\renderers\Html.jl:598
+│   [3] (::Stipple.Pages.var"#6#7"{typeof(ui), String, Module, Int64, Int64, Module, Bool, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}, Page})()
+│     @ Stipple.Pages C:\Users\Hariom\.julia\packages\Stipple\PeeOU\src\Pages.jl:90
+│   [4] run_route(r::Genie.Router.Route)
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:547
+│   [5] route_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:172
+│   [6] route_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:147 [inlined]
+│   [7] handle_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:321
+│   [8] handle_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:313 [inlined]
+│   [9] (::Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response})()
+│     @ Genie.Server C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\macros.jl:123
+│  [10] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [11] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [12] #153
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:425 [inlined]
+│  [13] run_work_thunk(thunk::Distributed.var"#153#154"{Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response}, Tuple{}, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}}, print_error::Bool)
+│     @ Distributed C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\process_messages.jl:70
+│  [14] #remotecall_fetch#158
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:450 [inlined]
+│  [15] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:449 [inlined]
+│  [16] #remotecall_fetch#162
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [17] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [18] setup_http_listener(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:365
+│  [19] setup_http_listener (repeats 2 times)
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:363 [inlined]
+│  [20] (::Genie.Server.var"#25#26"{typeof(Genie.Server.setup_http_listener)})(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:334
+│  [21] setup_http_streamer(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:354
+│  [22] (::Genie.Server.var"#6#12")(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:125
+│  [23] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [24] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [25] handle_connection(f::Function, c::HTTP.Connections.Connection{Sockets.TCPSocket}, listener::HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, readtimeout::Int64, access_log::Nothing, verbose::Bool)
+│     @ HTTP.Servers C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:469
+│  [26] macro expansion
+│     @ C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:401 [inlined]
+│  [27] (::HTTP.Servers.var"#16#17"{Genie.Server.var"#6#12", HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, Set{HTTP.Connections.Connection}, Int64, Nothing, ReentrantLock, Bool, Base.Semaphore, HTTP.Connections.Connection{Sockets.TCPSocket}})()
+│     @ HTTP.Servers .\task.jl:514
+│ 
+└ @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:377
+┌ Error: 2026-02-03 18:05:41 UndefVarError: `span` not defined
+│ Stacktrace:
+│   [1] ui()
+│     @ Main C:\Users\Hariom\.gemini\antigravity\scratch\MiniFastQC\app.jl:84
+│   [2] html!(data::typeof(ui); context::Module, status::Int64, headers::Dict{String, String}, layout::String, forceparse::Bool, noparse::Bool, vars::Base.Pairs{Symbol, Main_ReactiveModel!_1, Tuple{Symbol}, NamedTuple{(:model,), Tuple{Main_ReactiveModel!_1}}})
+│     @ Genie.Renderer.Html C:\Users\Hariom\.julia\packages\Genie\10p19\src\renderers\Html.jl:598
+│   [3] (::Stipple.Pages.var"#6#7"{typeof(ui), String, Module, Int64, Int64, Module, Bool, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}, Page})()
+│     @ Stipple.Pages C:\Users\Hariom\.julia\packages\Stipple\PeeOU\src\Pages.jl:90
+│   [4] run_route(r::Genie.Router.Route)
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:547
+│   [5] route_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:172
+│   [6] route_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:147 [inlined]
+│   [7] handle_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:321
+│   [8] handle_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:313 [inlined]
+│   [9] (::Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response})()
+│     @ Genie.Server C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\macros.jl:123
+│  [10] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [11] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [12] #153
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:425 [inlined]
+│  [13] run_work_thunk(thunk::Distributed.var"#153#154"{Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response}, Tuple{}, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}}, print_error::Bool)
+│     @ Distributed C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\process_messages.jl:70
+│  [14] #remotecall_fetch#158
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:450 [inlined]
+│  [15] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:449 [inlined]
+│  [16] #remotecall_fetch#162
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [17] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [18] setup_http_listener(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:365
+│  [19] setup_http_listener (repeats 2 times)
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:363 [inlined]
+│  [20] (::Genie.Server.var"#25#26"{typeof(Genie.Server.setup_http_listener)})(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:334
+│  [21] setup_http_streamer(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:354
+│  [22] (::Genie.Server.var"#6#12")(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:125
+│  [23] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [24] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [25] handle_connection(f::Function, c::HTTP.Connections.Connection{Sockets.TCPSocket}, listener::HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, readtimeout::Int64, access_log::Nothing, verbose::Bool)
+│     @ HTTP.Servers C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:469
+│  [26] macro expansion
+│     @ C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:401 [inlined]
+│  [27] (::HTTP.Servers.var"#16#17"{Genie.Server.var"#6#12", HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, Set{HTTP.Connections.Connection}, Int64, Nothing, ReentrantLock, Bool, Base.Semaphore, HTTP.Connections.Connection{Sockets.TCPSocket}})()
+│     @ HTTP.Servers .\task.jl:514
+│ 
+└ @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:377
+┌ Error: 2026-02-03 18:05:45 UndefVarError: `span` not defined
+│ Stacktrace:
+│   [1] ui()
+│     @ Main C:\Users\Hariom\.gemini\antigravity\scratch\MiniFastQC\app.jl:84
+│   [2] html!(data::typeof(ui); context::Module, status::Int64, headers::Dict{String, String}, layout::String, forceparse::Bool, noparse::Bool, vars::Base.Pairs{Symbol, Main_ReactiveModel!_1, Tuple{Symbol}, NamedTuple{(:model,), Tuple{Main_ReactiveModel!_1}}})
+│     @ Genie.Renderer.Html C:\Users\Hariom\.julia\packages\Genie\10p19\src\renderers\Html.jl:598
+│   [3] (::Stipple.Pages.var"#6#7"{typeof(ui), String, Module, Int64, Int64, Module, Bool, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}, Page})()
+│     @ Stipple.Pages C:\Users\Hariom\.julia\packages\Stipple\PeeOU\src\Pages.jl:90
+│   [4] run_route(r::Genie.Router.Route)
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:547
+│   [5] route_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:172
+│   [6] route_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:147 [inlined]
+│   [7] handle_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:321
+│   [8] handle_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:313 [inlined]
+│   [9] (::Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response})()
+│     @ Genie.Server C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\macros.jl:123
+│  [10] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [11] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [12] #153
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:425 [inlined]
+│  [13] run_work_thunk(thunk::Distributed.var"#153#154"{Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response}, Tuple{}, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}}, print_error::Bool)
+│     @ Distributed C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\process_messages.jl:70
+│  [14] #remotecall_fetch#158
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:450 [inlined]
+│  [15] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:449 [inlined]
+│  [16] #remotecall_fetch#162
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [17] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [18] setup_http_listener(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:365
+│  [19] setup_http_listener (repeats 2 times)
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:363 [inlined]
+│  [20] (::Genie.Server.var"#25#26"{typeof(Genie.Server.setup_http_listener)})(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:334
+│  [21] setup_http_streamer(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:354
+│  [22] (::Genie.Server.var"#6#12")(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:125
+│  [23] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [24] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [25] handle_connection(f::Function, c::HTTP.Connections.Connection{Sockets.TCPSocket}, listener::HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, readtimeout::Int64, access_log::Nothing, verbose::Bool)
+│     @ HTTP.Servers C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:469
+│  [26] macro expansion
+│     @ C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:401 [inlined]
+│  [27] (::HTTP.Servers.var"#16#17"{Genie.Server.var"#6#12", HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, Set{HTTP.Connections.Connection}, Int64, Nothing, ReentrantLock, Bool, Base.Semaphore, HTTP.Connections.Connection{Sockets.TCPSocket}})()
+│     @ HTTP.Servers .\task.jl:514
+│ 
+└ @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:377
+┌ Error: 2026-02-03 18:05:48 UndefVarError: `span` not defined
+│ Stacktrace:
+│   [1] ui()
+│     @ Main C:\Users\Hariom\.gemini\antigravity\scratch\MiniFastQC\app.jl:84
+│   [2] html!(data::typeof(ui); context::Module, status::Int64, headers::Dict{String, String}, layout::String, forceparse::Bool, noparse::Bool, vars::Base.Pairs{Symbol, Main_ReactiveModel!_1, Tuple{Symbol}, NamedTuple{(:model,), Tuple{Main_ReactiveModel!_1}}})
+│     @ Genie.Renderer.Html C:\Users\Hariom\.julia\packages\Genie\10p19\src\renderers\Html.jl:598
+│   [3] (::Stipple.Pages.var"#6#7"{typeof(ui), String, Module, Int64, Int64, Module, Bool, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}, Page})()
+│     @ Stipple.Pages C:\Users\Hariom\.julia\packages\Stipple\PeeOU\src\Pages.jl:90
+│   [4] run_route(r::Genie.Router.Route)
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:547
+│   [5] route_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:172
+│   [6] route_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:147 [inlined]
+│   [7] handle_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:321
+│   [8] handle_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:313 [inlined]
+│   [9] (::Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response})()
+│     @ Genie.Server C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\macros.jl:123
+│  [10] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [11] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [12] #153
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:425 [inlined]
+│  [13] run_work_thunk(thunk::Distributed.var"#153#154"{Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response}, Tuple{}, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}}, print_error::Bool)
+│     @ Distributed C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\process_messages.jl:70
+│  [14] #remotecall_fetch#158
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:450 [inlined]
+│  [15] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:449 [inlined]
+│  [16] #remotecall_fetch#162
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [17] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [18] setup_http_listener(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:365
+│  [19] setup_http_listener (repeats 2 times)
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:363 [inlined]
+│  [20] (::Genie.Server.var"#25#26"{typeof(Genie.Server.setup_http_listener)})(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:334
+│  [21] setup_http_streamer(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:354
+│  [22] (::Genie.Server.var"#6#12")(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:125
+│  [23] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [24] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [25] handle_connection(f::Function, c::HTTP.Connections.Connection{Sockets.TCPSocket}, listener::HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, readtimeout::Int64, access_log::Nothing, verbose::Bool)
+│     @ HTTP.Servers C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:469
+│  [26] macro expansion
+│     @ C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:401 [inlined]
+│  [27] (::HTTP.Servers.var"#16#17"{Genie.Server.var"#6#12", HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, Set{HTTP.Connections.Connection}, Int64, Nothing, ReentrantLock, Bool, Base.Semaphore, HTTP.Connections.Connection{Sockets.TCPSocket}})()
+│     @ HTTP.Servers .\task.jl:514
+│ 
+└ @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:377
+┌ Info: 2026-02-03 18:06:36 Watching ["C:\\Users\\Hariom\\.gemini\\antigravity\\scratch\\MiniFastQC"]
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:19
+┌ Info: 2026-02-03 18:07:12 Web Server starting at http://127.0.0.1:8000 - press Ctrl/Cmd+C to stop the server. 
+└ @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:194
+┌ Info: 2026-02-03 18:07:13 Autoreloading
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:22
+┌ Info: 2026-02-03 18:07:13 Listening on: 127.0.0.1:8000, thread id: 1
+└ @ HTTP.Servers C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:382
+┌ Error: 2026-02-03 18:08:08 UndefVarError: `div` not defined
+│ Stacktrace:
+│   [1] ui()
+│     @ Main C:\Users\Hariom\.gemini\antigravity\scratch\MiniFastQC\app.jl:85
+│   [2] html!(data::typeof(ui); context::Module, status::Int64, headers::Dict{String, String}, layout::String, forceparse::Bool, noparse::Bool, vars::Base.Pairs{Symbol, Main_ReactiveModel!_1, Tuple{Symbol}, NamedTuple{(:model,), Tuple{Main_ReactiveModel!_1}}})
+│     @ Genie.Renderer.Html C:\Users\Hariom\.julia\packages\Genie\10p19\src\renderers\Html.jl:598
+│   [3] (::Stipple.Pages.var"#6#7"{typeof(ui), String, Module, Int64, Int64, Module, Bool, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}, Page})()
+│     @ Stipple.Pages C:\Users\Hariom\.julia\packages\Stipple\PeeOU\src\Pages.jl:90
+│   [4] run_route(r::Genie.Router.Route)
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:547
+│   [5] route_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:172
+│   [6] route_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:147 [inlined]
+│   [7] handle_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:321
+│   [8] handle_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:313 [inlined]
+│   [9] (::Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response})()
+│     @ Genie.Server C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\macros.jl:123
+│  [10] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [11] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [12] #153
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:425 [inlined]
+│  [13] run_work_thunk(thunk::Distributed.var"#153#154"{Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response}, Tuple{}, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}}, print_error::Bool)
+│     @ Distributed C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\process_messages.jl:70
+│  [14] #remotecall_fetch#158
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:450 [inlined]
+│  [15] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:449 [inlined]
+│  [16] #remotecall_fetch#162
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [17] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [18] setup_http_listener(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:365
+│  [19] setup_http_listener (repeats 2 times)
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:363 [inlined]
+│  [20] (::Genie.Server.var"#25#26"{typeof(Genie.Server.setup_http_listener)})(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:334
+│  [21] setup_http_streamer(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:354
+│  [22] (::Genie.Server.var"#6#12")(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:125
+│  [23] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [24] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [25] handle_connection(f::Function, c::HTTP.Connections.Connection{Sockets.TCPSocket}, listener::HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, readtimeout::Int64, access_log::Nothing, verbose::Bool)
+│     @ HTTP.Servers C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:469
+│  [26] macro expansion
+│     @ C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:401 [inlined]
+│  [27] (::HTTP.Servers.var"#16#17"{Genie.Server.var"#6#12", HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, Set{HTTP.Connections.Connection}, Int64, Nothing, ReentrantLock, Bool, Base.Semaphore, HTTP.Connections.Connection{Sockets.TCPSocket}})()
+│     @ HTTP.Servers .\task.jl:514
+│ 
+└ @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:377
+┌ Error: 2026-02-03 18:08:13 UndefVarError: `div` not defined
+│ Stacktrace:
+│   [1] ui()
+│     @ Main C:\Users\Hariom\.gemini\antigravity\scratch\MiniFastQC\app.jl:85
+│   [2] html!(data::typeof(ui); context::Module, status::Int64, headers::Dict{String, String}, layout::String, forceparse::Bool, noparse::Bool, vars::Base.Pairs{Symbol, Main_ReactiveModel!_1, Tuple{Symbol}, NamedTuple{(:model,), Tuple{Main_ReactiveModel!_1}}})
+│     @ Genie.Renderer.Html C:\Users\Hariom\.julia\packages\Genie\10p19\src\renderers\Html.jl:598
+│   [3] (::Stipple.Pages.var"#6#7"{typeof(ui), String, Module, Int64, Int64, Module, Bool, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}, Page})()
+│     @ Stipple.Pages C:\Users\Hariom\.julia\packages\Stipple\PeeOU\src\Pages.jl:90
+│   [4] run_route(r::Genie.Router.Route)
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:547
+│   [5] route_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Router C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:172
+│   [6] route_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Router.jl:147 [inlined]
+│   [7] handle_request(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:321
+│   [8] handle_request
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:313 [inlined]
+│   [9] (::Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response})()
+│     @ Genie.Server C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\macros.jl:123
+│  [10] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [11] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [12] #153
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:425 [inlined]
+│  [13] run_work_thunk(thunk::Distributed.var"#153#154"{Genie.Server.var"#28#29"{HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}}, HTTP.Messages.Request, HTTP.Messages.Response}, Tuple{}, Base.Pairs{Symbol, Union{}, Tuple{}, NamedTuple{(), Tuple{}}}}, print_error::Bool)
+│     @ Distributed C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\process_messages.jl:70
+│  [14] #remotecall_fetch#158
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:450 [inlined]
+│  [15] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:449 [inlined]
+│  [16] #remotecall_fetch#162
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [17] remotecall_fetch
+│     @ C:\Users\Hariom\.julia\juliaup\julia-1.9.4+0.x64.w64.mingw32\share\julia\stdlib\v1.9\Distributed\src\remotecall.jl:492 [inlined]
+│  [18] setup_http_listener(req::HTTP.Messages.Request, res::HTTP.Messages.Response; stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:365
+│  [19] setup_http_listener (repeats 2 times)
+│     @ C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:363 [inlined]
+│  [20] (::Genie.Server.var"#25#26"{typeof(Genie.Server.setup_http_listener)})(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:334
+│  [21] setup_http_streamer(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:354
+│  [22] (::Genie.Server.var"#6#12")(stream::HTTP.Streams.Stream{HTTP.Messages.Request, HTTP.Connections.Connection{Sockets.TCPSocket}})
+│     @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:125
+│  [23] #invokelatest#2
+│     @ .\essentials.jl:819 [inlined]
+│  [24] invokelatest
+│     @ .\essentials.jl:816 [inlined]
+│  [25] handle_connection(f::Function, c::HTTP.Connections.Connection{Sockets.TCPSocket}, listener::HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, readtimeout::Int64, access_log::Nothing, verbose::Bool)
+│     @ HTTP.Servers C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:469
+│  [26] macro expansion
+│     @ C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:401 [inlined]
+│  [27] (::HTTP.Servers.var"#16#17"{Genie.Server.var"#6#12", HTTP.Servers.Listener{Nothing, Sockets.TCPServer}, Set{HTTP.Connections.Connection}, Int64, Nothing, ReentrantLock, Bool, Base.Semaphore, HTTP.Connections.Connection{Sockets.TCPSocket}})()
+│     @ HTTP.Servers .\task.jl:514
+│ 
+└ @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:377
+┌ Info: 2026-02-03 18:09:26 Watching ["C:\\Users\\Hariom\\.gemini\\antigravity\\scratch\\MiniFastQC"]
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:19
+┌ Info: 2026-02-03 18:09:58 Web Server starting at http://127.0.0.1:8000 - press Ctrl/Cmd+C to stop the server. 
+└ @ Genie.Server C:\Users\Hariom\.julia\packages\Genie\10p19\src\Server.jl:194
+┌ Info: 2026-02-03 18:09:59 Autoreloading
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:22
+┌ Info: 2026-02-03 18:09:59 Listening on: 127.0.0.1:8000, thread id: 1
+└ @ HTTP.Servers C:\Users\Hariom\.julia\packages\HTTP\ShTJs\src\Servers.jl:382
+┌ Info: 2026-02-03 18:10:40 Autoreloading
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:22
+┌ Info: 2026-02-03 18:10:45 Autoreloading
+└ @ GenieAutoReload C:\Users\Hariom\.julia\packages\GenieAutoReload\qpImd\src\GenieAutoReload.jl:22
+┌ Error: 2026-02-03 18:10:47 Error watching manifest
+│   exception = (Revise.ReviseEvalException("C:\\Users\\Hariom\\.julia\\packages\\JSON\\eypqd\\src\\utils.jl:11", ErrorException("invalid redefinition of constant _in!"), Any[(top-level scope at utils.jl:11, 1)]), Union{Ptr{Nothing}, Base.InterpreterIP}[Ptr{Nothing} @0x00007ffb0fb12737])
+└ @ Revise C:\Users\Hariom\.julia\packages\Revise\bVQJC\src\pkgs.jl:495

@@ -1,0 +1,26 @@
+# Julia & System files
+.DS_Store
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+deps/deps.jl
+deps/build.log
+Thumbs.db
+desktop.ini
+.ipynb_checkpoints/
+
+# Private Configuration & Secrets
+config.jl
+.env
+secret.json
+credentials.json
+private.key
+*.pem
+*.key
+
+# Temporary files & exports
+temp/
+*.png
+*.sdf
+*.jpg
+results/
